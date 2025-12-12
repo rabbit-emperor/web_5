@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Парковка (Спрощена)</title>
+</head>
+<body>
+
+    <h1>Парковка (Тільки номер і тип)</h1>
+
+    <div style="margin-bottom: 20px;">
+        <h3>Заїзд на парковку</h3>
+        
+        <label>Тип транспорту:</label>
+        <select id="vType">
+            <option value="car">Легкове авто (Car)</option>
+            <option value="truck">Вантажівка (Truck)</option>
+            <option value="moto">Мотоцикл (Moto)</option>
+        </select>
+        <br><br>
+
+        <label>Номерний знак:</label>
+        <input type="text" id="vPlate" placeholder="Введіть номер...">
+        <br><br>
+
+        <button onclick="uiParkVehicle()">Заїхати</button>
+    </div>
+
+    <hr>
+
+    <div>
+        <h3>Стан парковки</h3>
+        <button onclick="uiRenderSpots()">Оновити</button>
+        <ul id="spotsList" style="line-height: 1.8;"></ul>
+    </div>
+
+    <hr>
+
+    <div>
+        <h3>Журнал подій</h3>
+        <div id="logOutput" style="border: 1px solid #ccc; padding: 10px; height: 150px; overflow: auto; font-family: monospace;">
+            Система готова.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
